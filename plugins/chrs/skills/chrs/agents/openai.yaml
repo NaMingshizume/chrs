@@ -1,0 +1,3 @@
+interface:
+  display_name: "任务分流与验收"
+  short_description: "按任务选模型和推理强度，必要时分派协作，并检查结果是否达标"

@@ -1,0 +1,20 @@
+{
+  "name": "chihaku-local",
+  "plugins": [
+    {
+      "category": "Developer Tools",
+      "name": "chrs",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/chrs",
+        "source": "local"
+      }
+    }
+  ],
+  "interface": {
+    "displayName": "Chihaku 本地插件"
+  }
+}

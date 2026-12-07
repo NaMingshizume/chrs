@@ -1,0 +1,23 @@
+{
+  "schema_version": "0.1",
+  "mode": "AUTO",
+  "root_model": "gpt-6.1-sol",
+  "root_reasoning_effort": "high",
+  "luna_model": "gpt-6-luna",
+  "luna_reasoning_effort": "high",
+  "max_luna_agents": 3,
+  "approval_policy": "on-request",
+  "sandbox_mode": "workspace-write",
+  "pending_proposal": null,
+  "delegation_strategy": "adaptive",
+  "default_luna_agents": 0,
+  "max_helper_calls": 6,
+  "max_reworks": 2,
+  "warn_after_minutes": 30,
+  "work_mode": "AUTO",
+  "terra_model": "gpt-6.1-terra",
+  "terra_reasoning_effort": "high",
+  "smart_routing": true,
+  "model_allowlist": [],
+  "model_denylist": []
+}

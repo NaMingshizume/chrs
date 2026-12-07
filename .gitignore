@@ -1,0 +1,14 @@
+.chrs/
+.codex/
+.plugin-home/
+.test-home/
+__pycache__/
+*.py[cod]
+*.log
+*.jsonl
+*.sqlite*
+.env
+.env.*
+auth.json
+Thumbs.db
+.DS_Store

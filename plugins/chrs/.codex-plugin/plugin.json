@@ -1,0 +1,27 @@
+{
+  "interface": {
+    "longDescription": "Chihaku · CHRS：按任务选择模型与强度，默认0子代理；工程任务绑定验收条件，执行真实检查、保存日志并拒绝失败或过期证据。保留三模式、审批、总并发3、预算与返工。工作流检查不等同平台权限。",
+    "composerIcon": "./assets/chihaku.png",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "logo": "./assets/chihaku.png",
+    "displayName": "Chihaku · CHRS",
+    "brandColor": "#A6A1B8",
+    "developerName": "时雨",
+    "defaultPrompt": [
+      "使用 CHRS 自动评估任务，省额度优先，选择合适的模型和强度并实际派发。",
+      "查看 CHRS 的模型候选、路由原因和实际执行证据。"
+    ],
+    "shortDescription": "智能选模型，执行检查后验收",
+    "category": "Developer Tools"
+  },
+  "description": "CHRS: cost-aware native model routing with executable acceptance contracts, revision-bound checks and root review.",
+  "author": {
+    "name": "时雨"
+  },
+  "version": "0.6.1",
+  "name": "chrs",
+  "skills": "./skills/"
+}
