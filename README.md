@@ -4,6 +4,12 @@ CHRS 是一个为 Codex 设计的任务分流和工程验收插件。小任务�
 
 **工程验收**会提前定义可检查的结果。运行检查后，控制器会核对退出状态、原始日志和文件指纹。失败或过期的检查记录无法用于该流程的验收。对于运行效果、界面体验和检查覆盖范围，主代理仍需审查实际结果。
 
+<img src="plugins/chrs/assets/chihaku.png" width="88" alt="Chihaku · CHRS 插件图标">
+
+**[安装 CHRS](#在-windows-安装)** · [协作与验收模式](#协作与验收) · [配置参考](plugins/chrs/skills/chrs/references/settings.md)
+
+可以从一句话开始：「先列出验收条件，再决定是否需要子代理。」CHRS 会按任务范围选择直接处理、分工执行或独立审查，并保存可复核的检查记录。
+
 ## 在 Windows 安装
 
 需要支持 `codex plugin` 的 Codex CLI、PowerShell 7 和 Python 3.11 或更新版本。Python 用于模型目录、验收和诊断。原生子代理和具体型号的可用性取决于当前 Codex 会话、账号和设置。
